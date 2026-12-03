@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 ## Simulation
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 ## Math
