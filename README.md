@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0394-decode-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0071-simplify-path) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0225-implement-stack-using-queues) |
