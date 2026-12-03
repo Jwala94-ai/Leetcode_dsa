@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
+| [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 | [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [1544-make-the-string-great](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1544-make-the-string-great) |
 ## Linked List
 |  |
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
