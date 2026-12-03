@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0071-simplify-path) |
+| [0076-minimum-window-substring](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0076-minimum-window-substring) |
 | [0227-basic-calculator-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
