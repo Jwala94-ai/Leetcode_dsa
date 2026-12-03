@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1544-make-the-string-great](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1544-make-the-string-great) |
 ## Sliding Window
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
+| [1544-make-the-string-great](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1544-make-the-string-great) |
 ## Linked List
 |  |
 | ------- |
