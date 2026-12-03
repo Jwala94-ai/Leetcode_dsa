@@ -46,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
+## Stack
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
