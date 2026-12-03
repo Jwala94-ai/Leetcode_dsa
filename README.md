@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
+| [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 | [1670-design-front-middle-back-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1670-design-front-middle-back-queue) |
 ## Queue
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 | [1670-design-front-middle-back-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1670-design-front-middle-back-queue) |
 ## Greedy
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 | [1544-make-the-string-great](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1544-make-the-string-great) |
 ## Linked List
 |  |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 ## Math
 |  |
 | ------- |
