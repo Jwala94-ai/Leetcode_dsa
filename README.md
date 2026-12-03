@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
+| [0704-binary-search](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0735-asteroid-collision) |
 | [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [0853-car-fleet](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0853-car-fleet) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
