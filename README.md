@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
+| [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
 |  |
@@ -48,9 +49,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
+## Greedy
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
