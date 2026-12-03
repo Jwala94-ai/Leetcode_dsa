@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
+| [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
+| [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1652-defuse-the-bomb](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1652-defuse-the-bomb) |
 | [1670-design-front-middle-back-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1670-design-front-middle-back-queue) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0567-permutation-in-string) |
+| [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
@@ -101,9 +104,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
