@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 | [0735-asteroid-collision](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0735-asteroid-collision) |
 | [0752-open-the-lock](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0752-open-the-lock) |
+| [0853-car-fleet](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1652-defuse-the-bomb](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1652-defuse-the-bomb) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
+| [0853-car-fleet](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0853-car-fleet) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Design
 |  |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0735-asteroid-collision) |
+| [0853-car-fleet](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [1544-make-the-string-great](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1544-make-the-string-great) |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
+| [0853-car-fleet](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0907-sum-of-subarray-minimums) |
 ## Math
