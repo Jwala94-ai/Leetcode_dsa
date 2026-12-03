@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
 | [1652-defuse-the-bomb](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1652-defuse-the-bomb) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2090-k-radius-subarray-averages) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
 | ------- |
@@ -59,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
+## Simulation
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
