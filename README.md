@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
+| [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1652-defuse-the-bomb](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1652-defuse-the-bomb) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
@@ -49,11 +50,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -75,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
