@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
 | [0219-contains-duplicate-ii](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0219-contains-duplicate-ii) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1652-defuse-the-bomb](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/1652-defuse-the-bomb) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2090-k-radius-subarray-averages) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0016-3sum-closest) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Design
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0649-dota2-senate](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0933-number-of-recent-calls) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
@@ -66,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Jwala94-ai/Leetcode_dsa/tree/master/2073-time-needed-to-buy-tickets) |
 ## Stack
 |  |
